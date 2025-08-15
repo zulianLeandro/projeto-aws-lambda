@@ -1,0 +1,48 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImagemProcessor.Tests", "ImagemProcessor.Tests\ImagemProcessor.Tests.csproj", "{2D0EB930-434C-89F9-EDD9-4DE9E283042C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "ImagemProcessor", "ImagemProcessor", "{660D82A6-FDD0-773C-272F-636B30A89B9C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{8FF72875-3D05-0B2A-95CA-A87C3BBB7DBC}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImagemProcessor", "ImagemProcessor\src\ImagemProcessor\ImagemProcessor.csproj", "{9792792F-B377-5FEC-0EDF-DB5B7AD34BAF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{D57E0090-EA2D-9120-7257-E4A6E8D811C8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ImagemProcessor.Tests", "ImagemProcessor\test\ImagemProcessor.Tests\ImagemProcessor.Tests.csproj", "{90080766-3822-7A48-D976-8E8F373BF704}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2D0EB930-434C-89F9-EDD9-4DE9E283042C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2D0EB930-434C-89F9-EDD9-4DE9E283042C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2D0EB930-434C-89F9-EDD9-4DE9E283042C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2D0EB930-434C-89F9-EDD9-4DE9E283042C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9792792F-B377-5FEC-0EDF-DB5B7AD34BAF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9792792F-B377-5FEC-0EDF-DB5B7AD34BAF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9792792F-B377-5FEC-0EDF-DB5B7AD34BAF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9792792F-B377-5FEC-0EDF-DB5B7AD34BAF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{90080766-3822-7A48-D976-8E8F373BF704}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{90080766-3822-7A48-D976-8E8F373BF704}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{90080766-3822-7A48-D976-8E8F373BF704}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{90080766-3822-7A48-D976-8E8F373BF704}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{8FF72875-3D05-0B2A-95CA-A87C3BBB7DBC} = {660D82A6-FDD0-773C-272F-636B30A89B9C}
+		{9792792F-B377-5FEC-0EDF-DB5B7AD34BAF} = {8FF72875-3D05-0B2A-95CA-A87C3BBB7DBC}
+		{D57E0090-EA2D-9120-7257-E4A6E8D811C8} = {660D82A6-FDD0-773C-272F-636B30A89B9C}
+		{90080766-3822-7A48-D976-8E8F373BF704} = {D57E0090-EA2D-9120-7257-E4A6E8D811C8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E5DA4017-C575-4439-AE72-2557F7489F98}
+	EndGlobalSection
+EndGlobal
